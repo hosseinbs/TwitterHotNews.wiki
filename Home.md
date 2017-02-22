@@ -30,7 +30,7 @@ The similarity measure is defined as:
 where <a href="https://www.codecogs.com/eqnedit.php?latex=T_{tweet}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?T_{tweet}" title="T_{tweet}" /></a> is the time the tweet is created at and <a href="https://www.codecogs.com/eqnedit.php?latex=T_{cluster}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?T_{cluster}" title="T_{cluster}" /></a> is the time center of the cluster. 
 So, if a tweet and a cluster are distant in time domain, the tweet has less chance to belong to that cluster.
 
-$\sigma$ is a parameter of the similarity measure, and captures the width of the bell-shaped function. 
+<a href="https://www.codecogs.com/eqnedit.php?latex=\sigma" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\sigma" title="\sigma" /></a> is a parameter of the similarity measure, and captures the width of the bell-shaped function. 
 
 ###STEP 4.3: Remove inactive tweets
 The clusters that are old (i.e. their time centre is more than 24 hours old) are removed
