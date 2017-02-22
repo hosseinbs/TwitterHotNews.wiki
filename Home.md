@@ -39,8 +39,8 @@ from the list of clusters.
 ##STEP 5: determining important news
 The importance of each cluster is defined as:
 
-<a href="https://www.codecogs.com/eqnedit.php?latex=importance&space;=&space;|C|&space;\times&space;(\sum_{t&space;\in&space;C}&space;n_{likes}(t)&plus;&space;n_{retweets}(t))," target="_blank"><img src="https://latex.codecogs.com/gif.latex?importance&space;=&space;|C|&space;\times&space;(\sum_{t&space;\in&space;C}&space;n_{likes}(t)&plus;&space;n_{retweets}(t))," title="importance = |C| \times (\sum_{t \in C} n_{likes}(t)+ n_{retweets}(t))," /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=importance&space;=&space;(\sum_{t&space;\in&space;C}&space;n_{likes}(t)&plus;&space;n_{retweets}(t))," target="_blank"><img src="https://latex.codecogs.com/gif.latex?importance&space;=&space;(\sum_{t&space;\in&space;C}&space;n_{likes}(t)&plus;&space;n_{retweets}(t))," title="importance = (\sum_{t \in C} n_{likes}(t)+ n_{retweets}(t))," /></a>
 
 where t is a tweet in cluster C, and <a href="https://www.codecogs.com/eqnedit.php?latex=n_{likes}(t)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?n_{likes}(t)" title="n_{likes}(t)" /></a> is the number of times 
 tweet t has been liked and <a href="https://www.codecogs.com/eqnedit.php?latex=n_{retweets}(t)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?n_{retweets}(t)" title="n_{retweets}(t)" /></a> is the number of times the tweet 
-t has been retweeted. |C| is the number of tweets in the cluster C.
+t has been retweeted. 
