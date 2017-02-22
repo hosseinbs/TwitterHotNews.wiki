@@ -25,7 +25,7 @@ This step is an iterative process. In each iteration a new tweet comes in and ba
 
 The similarity measure is defined as:
 
-$ similarity = cosine(tfidf_{tweet}, tfidf_{cluster}) * \exp(\frac{-(T_{tweet} - T_{cluster})^2}{2\sigma^2}), $
+$similarity = cosine(tfidf_{tweet}, tfidf_{cluster}) * \exp(\frac{-(T_{tweet} - T_{cluster})^2}{2\sigma^2}),$
 
 where $T_{tweet}$ is the time the tweet is created at and $T_{cluster}$ is the time center of the cluster. 
 So, if a tweet and a cluster are distant in time domain, the tweet has less chance to belong to that cluster.
