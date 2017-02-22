@@ -25,6 +25,8 @@ This step is an iterative process. In each iteration a new tweet comes in and ba
 
 The similarity measure is defined as:
 
+<a href="https://www.codecogs.com/eqnedit.php?latex=similarity&space;=&space;cosine(tfidf_{tweet},&space;tfidf_{cluster})&space;*&space;\exp(\frac{-(T_{tweet}&space;-&space;T_{cluster})^2}{2\sigma^2})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?similarity&space;=&space;cosine(tfidf_{tweet},&space;tfidf_{cluster})&space;*&space;\exp(\frac{-(T_{tweet}&space;-&space;T_{cluster})^2}{2\sigma^2})" title="similarity = cosine(tfidf_{tweet}, tfidf_{cluster}) * \exp(\frac{-(T_{tweet} - T_{cluster})^2}{2\sigma^2})" /></a>
+
 $similarity = cosine(tfidf_{tweet}, tfidf_{cluster}) * \exp(\frac{-(T_{tweet} - T_{cluster})^2}{2\sigma^2}),$
 
 where $T_{tweet}$ is the time the tweet is created at and $T_{cluster}$ is the time center of the cluster. 
