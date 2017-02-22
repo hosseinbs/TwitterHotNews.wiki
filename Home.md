@@ -27,9 +27,7 @@ The similarity measure is defined as:
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=similarity&space;=&space;cosine(tfidf_{tweet},&space;tfidf_{cluster})&space;*&space;\exp(\frac{-(T_{tweet}&space;-&space;T_{cluster})^2}{2\sigma^2})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?similarity&space;=&space;cosine(tfidf_{tweet},&space;tfidf_{cluster})&space;*&space;\exp(\frac{-(T_{tweet}&space;-&space;T_{cluster})^2}{2\sigma^2})" title="similarity = cosine(tfidf_{tweet}, tfidf_{cluster}) * \exp(\frac{-(T_{tweet} - T_{cluster})^2}{2\sigma^2})" /></a>
 
-$similarity = cosine(tfidf_{tweet}, tfidf_{cluster}) * \exp(\frac{-(T_{tweet} - T_{cluster})^2}{2\sigma^2}),$
-
-where $T_{tweet}$ is the time the tweet is created at and $T_{cluster}$ is the time center of the cluster. 
+where <a href="https://www.codecogs.com/eqnedit.php?latex=T_{tweet}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?T_{tweet}" title="T_{tweet}" /></a> is the time the tweet is created at and <a href="https://www.codecogs.com/eqnedit.php?latex=T_{cluster}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?T_{cluster}" title="T_{cluster}" /></a> is the time center of the cluster. 
 So, if a tweet and a cluster are distant in time domain, the tweet has less chance to belong to that cluster.
 
 $\sigma$ is a parameter of the similarity measure, and captures the width of the bell-shaped function. 
@@ -41,8 +39,8 @@ from the list of clusters.
 ##STEP 5: determining important news
 The importance of each cluster is defined as:
 
-$ importance =  |C| \times (\sum_{t \in C} n_{likes}(t)+ n_{retweets}(t)), $
+<a href="https://www.codecogs.com/eqnedit.php?latex=importance&space;=&space;|C|&space;\times&space;(\sum_{t&space;\in&space;C}&space;n_{likes}(t)&plus;&space;n_{retweets}(t))," target="_blank"><img src="https://latex.codecogs.com/gif.latex?importance&space;=&space;|C|&space;\times&space;(\sum_{t&space;\in&space;C}&space;n_{likes}(t)&plus;&space;n_{retweets}(t))," title="importance = |C| \times (\sum_{t \in C} n_{likes}(t)+ n_{retweets}(t))," /></a>
 
-where $ t $ is a tweet in cluster $C$, and $n_{likes}(t)$ is the number of times 
-tweet $t$ has been liked and $n_{retweets}(t)$ is the number of times the tweet 
-$t$ has been retweeted. $|C|$ is the number of tweets in the cluster $C$.
+where t is a tweet in cluster C, and <a href="https://www.codecogs.com/eqnedit.php?latex=n_{likes}(t)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?n_{likes}(t)" title="n_{likes}(t)" /></a> is the number of times 
+tweet t has been liked and <a href="https://www.codecogs.com/eqnedit.php?latex=n_{retweets}(t)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?n_{retweets}(t)" title="n_{retweets}(t)" /></a> is the number of times the tweet 
+t has been retweeted. |C| is the number of tweets in the cluster C.
