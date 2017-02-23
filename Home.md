@@ -44,3 +44,13 @@ The importance of each cluster is defined as:
 where t is a tweet in cluster C, and <a href="https://www.codecogs.com/eqnedit.php?latex=n_{likes}(t)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?n_{likes}(t)" title="n_{likes}(t)" /></a> is the number of times 
 tweet t has been liked and <a href="https://www.codecogs.com/eqnedit.php?latex=n_{retweets}(t)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?n_{retweets}(t)" title="n_{retweets}(t)" /></a> is the number of times the tweet 
 t has been retweeted. 
+
+##Future Work:
+###As the clustering is performed in an online manner and we are using a fixed threshold to determine the
+similarity of two clusters, fragmentation might happen. This would lead to several duplicate clusters that
+ belong to the same topic. A second pass should be added to combine duplicate clusters.
+
+### Treating Named Entities differently can improve the accuracy of the system. Using an already trained named entity recognizer (e.g. by using Stanford NLP) we can find the Peoples, locations etc. from the tweets and improve the accuracy of clustering.
+
+###Using a Topic Modeller (E.g. LDA), we can group the news about the same topic. Then we can perform Event clustering on each topic separately.  This way we can recommend the hot news news to the subjects based on the 
+topics they like.
